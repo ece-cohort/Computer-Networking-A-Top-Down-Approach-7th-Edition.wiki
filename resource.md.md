@@ -1,4 +1,3 @@
-Welcome to the Computer-Networking-A-Top-Down-Approach-7th-Edition wiki!
 ##### ireshark Labs : http://www-net.cs.umass.edu/wireshark-labs/ 
 ##### Powerpoint slides : http://www-net.cs.umass.edu/kurose-ross-ppt-7e/ 
 ##### https://github.com/innun/Computer-Networking/tree/master/Kurose_Ross_Wireshark_labs_7th_ed
